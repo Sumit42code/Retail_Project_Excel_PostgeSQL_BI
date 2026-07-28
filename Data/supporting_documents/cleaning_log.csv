@@ -1,0 +1,13 @@
+﻿issue_id,dataset,column,issue_found,rows_affected,cleaning_rule,reason,status
+DQ001,Sales,transaction_id,Exact duplicate transactions,30,Retained the first record for each transaction ID and removed identical duplicates,"Prevents inflated transaction, revenue and unit counts",Completed
+DQ002,Sales,customer_id,Missing customer IDs,25,Replaced blanks with CUS00000 and added an Unknown Customer record,Preserves valid sales and maintains foreign-key integrity,Completed
+DQ003,Sales,discount,Missing discounts,46,Replaced missing values with 0.0000 and retained an audit flag,Blank discount was treated as no discount; one blank was in a duplicate removed earlier,Completed
+DQ004,Sales,payment_method,Eight inconsistent payment labels,35,Standardised through the payment-method mapping table,Prevents duplicate categories in reports,Completed
+DQ005,Sales,unit_price,Extreme unit-price outliers,20,"When unit price exceeded three times the product selling price, replaced it with the product selling price and retained a flag",Corrects clear data-entry errors without changing normal promotional prices,Completed
+DQ006,Products,category,Inconsistent category labels,8,Standardised through a category mapping table,Ensures correct category grouping,Completed
+DQ007,Products,purchase_cost,Missing product costs,6,Replaced each missing value with the average purchase cost for the same subcategory and retained a flag,Preserves products and supports profit calculations,Completed
+DQ008,Customers,city,Inconsistent city names and abbreviations,10,Standardised through a city mapping table,Supports accurate geographic reporting,Completed
+DQ009,Customers,loyalty_member,Inconsistent Yes/No formats,8,Standardised to Yes and No,Supports reliable loyalty comparisons,Completed
+DQ010,Suppliers,average_delivery_days,Missing delivery times,3,Replaced missing values with the rounded overall average of 13 days and retained a flag,Preserves suppliers and enables supplier comparisons,Completed
+DQ011,Inventory,stock_received,Missing stock-received values,25,Derived stock received as closing stock + units sold - opening stock and retained a flag,Uses the inventory balance equation to preserve records,Completed
+DQ012,Inventory,closing_stock,Negative or inconsistent closing balances,30,Recalculated closing stock as opening stock + stock received - units sold and retained a correction flag,Creates mathematically consistent inventory balances,Completed

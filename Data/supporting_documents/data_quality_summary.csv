@@ -1,0 +1,17 @@
+﻿dataset,metric,raw_value,clean_value,status
+Sales,Total rows,12030,12000,Completed
+Sales,Duplicate transaction IDs,30,0,Resolved
+Sales,Missing customer IDs,25,0,Resolved
+Sales,Missing discounts,46,0,Resolved
+Sales,Payment-method labels,8,4,Resolved
+Sales,Price outliers,20,0,Corrected
+Products,Total rows,120,120,Completed
+Products,Missing purchase costs,6,0,Resolved
+Customers,Total rows,500,501,Unknown customer added
+Customers,Loyalty labels,6,2,Resolved
+Stores,Total rows,8,8,Completed
+Suppliers,Missing delivery days,3,0,Resolved
+Inventory,Total rows,17280,17280,Completed
+Inventory,Missing stock received,25,0,Resolved
+Inventory,Negative closing stock,30,0,Resolved
+Inventory,Calculation mismatches,30,0,Corrected
