@@ -315,12 +315,6 @@ The following results were calculated from the cleaned data and validated betwee
 ## Sales performance
 <img width="242" height="202" alt="image" src="https://github.com/user-attachments/assets/33d3a080-33f2-4e7a-a0a8-1fc6317c687b" />
 
-# Latest inventory position 
-![Uploading image.png…]()
-
-Image placement: validation page
-Take a screenshot of the Power BI validation page showing key measures or a validation Matrix.
-Place it here:
 # 8. Key Findings 
 ### The main validated findings include:
 - FreshMart NZ generated NZ$402,858.70 in Revenue from 12,000 transactions.
