@@ -308,11 +308,13 @@ The Inventory and Reorder dashboard identifies products and stores requiring sto
 - Stock Shortfall by Category
 - Top Suppliers by Inventory Attention
 - Detailed Reorder List
+
 <img width="594" height="332" alt="image" src="https://github.com/user-attachments/assets/314a59cb-02d4-49dd-afb6-7bd5e2739364" />
 
 # 7. Validated Project Results
 The following results were calculated from the cleaned data and validated between PostgreSQL and Power BI.
 ## Sales performance
+
 <img width="242" height="202" alt="image" src="https://github.com/user-attachments/assets/33d3a080-33f2-4e7a-a0a8-1fc6317c687b" />
 
 # 8. Key Findings 
