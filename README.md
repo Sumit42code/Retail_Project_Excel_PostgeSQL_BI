@@ -283,11 +283,12 @@ The Executive Overview dashboard provides a high-level summary of company perfor
 - Revenue and Profit by Category
 - Top 10 Products by Revenue
 Image placement: Executive Overview
-Take a full-page screenshot with all slicers cleared.
-Place it here:
+<img width="1000 height="500" alt="image" src="https://github.com/user-attachments/assets/7626f07a-7f9e-4330-a950-10b7196f0428" />
+
 
 # 6. Inventory and Reorder Dashboard
 The Inventory and Reorder dashboard identifies products and stores requiring stock attention.
+
 ## Dashboard content
 ### Slicers
 - Store
@@ -307,9 +308,8 @@ The Inventory and Reorder dashboard identifies products and stores requiring sto
 - Stock Shortfall by Category
 - Top Suppliers by Inventory Attention
 - Detailed Reorder List
-Image placement: Inventory dashboard
-Take a full-page screenshot with all filters cleared.
-Place it here:
+<img width="594" height="332" alt="image" src="https://github.com/user-attachments/assets/314a59cb-02d4-49dd-afb6-7bd5e2739364" />
+
 # 7. Validated Project Results
 The following results were calculated from the cleaned data and validated between PostgreSQL and Power BI.
 ## Sales performance
