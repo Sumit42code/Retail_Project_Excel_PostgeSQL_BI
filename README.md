@@ -181,11 +181,11 @@ The PostgreSQL scripts used in this project are stored in the [`sql`](sql/) fold
 
 Key files include:
 
-- [`03_create_tables.sql`](sql/03_create_tables.sql) — creates the main retail tables and constraints
-- [`05_validate_import.sql`](sql/05_validate_import.sql) — checks row counts and data quality
-- [`06_business_queries.sql`](sql/06_business_queries.sql) — answers the main business questions
-- [`07_create_views.sql`](sql/07_create_views.sql) — creates analytical views for Power BI
-- [`08_validate_views.sql`](sql/08_validate_views.sql) — validates the analytical views
+- [`03_create_tables.sql`](SQL/03_create_tables.sql) — creates the main retail tables and constraints
+- [`05_validate_import.sql`](SQL/05_validate_import.sql) — checks row counts and data quality
+- [`06_business_queries.sql`](SQL/06_business_queries.sql) — answers the main business questions
+- [`07_create_views.sql`](SQL/07_create_views.sql) — creates analytical views for Power BI
+- [`08_validate_views.sql`](SQL/08_validate_views.sql) — validates the analytical views
 
 ## SQL Validation
 The import validation script checks:
