@@ -45,7 +45,7 @@ The main objectives are:
 - GitHub: Project documentation and portfolio presentation
 
 # Dataset Overview
-<img width="384" height="192" alt="image" src="https://github.com/user-attachments/assets/5cb8d570-ae16-4381-b5ac-f1f8b4382342" />
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/5cb8d570-ae16-4381-b5ac-f1f8b4382342" />
 
 ## Data Source and Generation
 The raw dataset used in this project is synthetic and was generated with the assistance of ChatGPT.
@@ -70,13 +70,11 @@ The data-cleaning rules, PostgreSQL database design, SQL analysis, Power BI mode
 - Business-rule violations
 
 # Sales profiling findings
-<img width="171" height="143" alt="image" src="https://github.com/user-attachments/assets/70abb59d-4de2-447b-8c10-1e96ad60792e" />
 
 After duplicate removal, the final Sales table contains:
 12,000 unique transactions
-Image placement: raw Sales data
-Take a screenshot of the Sales_Raw worksheet showing the column headings and several raw rows.
-Place it here:
+
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/70abb59d-4de2-447b-8c10-1e96ad60792e" />
 
 # Power Query Cleaning Approach
 Separate Power Query queries were created for each dataset:
@@ -129,7 +127,7 @@ Supporting mapping queries were loaded as Connection Only, including:
 # Data-Quality Flags
 The following audit columns were created to preserve evidence of the original problems:
 
-<img width="356" height="200" alt="image" src="https://github.com/user-attachments/assets/f5faa86c-015e-4d85-93ce-708d3e2bd470" />
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/f5faa86c-015e-4d85-93ce-708d3e2bd470" />
 
 These flags provide an audit trail and make the cleaning process transparent.
 
@@ -159,12 +157,14 @@ The PostgreSQL database uses a relational structure with six core tables:
 - retail.inventory
   
 ## Main relationships 
-<img width="137" height="80" alt="image" src="https://github.com/user-attachments/assets/774d41a0-7516-4d08-8967-8a78b957780f" />
 
 Primary keys and foreign keys were used to protect data integrity. 
-Image placement: PostgreSQL schema
+
+<img width="677" height="449" alt="image" src="https://github.com/user-attachments/assets/1e4b002d-61f7-4c95-9ae1-0d29d6c2b214" />
+
+
 Create a database relationship diagram in pgAdmin or another diagram tool.
-Place it here:
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/774d41a0-7516-4d08-8967-8a78b957780f" />
 
 ## Import Order
 Because of foreign-key dependencies, the clean CSV files are imported in this order:
@@ -198,9 +198,10 @@ The import validation script checks:
 - Negative inventory values
 - Inventory balance errors
 - Invalid foreign-key relationships
-Image placement: SQL validation
-Run the validation queries in pgAdmin or VS Code and take a screenshot showing the row-count results.
-Place it here:
+
+<img width="669" height="461" alt="image" src="https://github.com/user-attachments/assets/6f7e5ae3-3cb2-42d6-8b20-ec02e67451a6" />
+
+
 ## SQL Business Questions
 - The SQL analysis answers questions such as:
 - What is the monthly revenue and profit trend?
@@ -263,9 +264,9 @@ The project includes DAX measures for:
 - Price outliers
 - Corrected inventory records
 
-# 5. Executive Overview Dashboard
+# 5. Dashboard
+##  Executive Overview Dashboard
 The Executive Overview dashboard provides a high-level summary of company performance.
-## Dashboard content
 ### Slicers
 - Year
 - Store
@@ -282,14 +283,11 @@ The Executive Overview dashboard provides a high-level summary of company perfor
 - Revenue by Store
 - Revenue and Profit by Category
 - Top 10 Products by Revenue
-Image placement: Executive Overview
-<img width="1000 height="500" alt="image" src="https://github.com/user-attachments/assets/7626f07a-7f9e-4330-a950-10b7196f0428" />
 
+<img width="602" height="350" alt="image" src="https://github.com/user-attachments/assets/a0d04a2f-202b-43d8-8401-9fb5474f1611" />
 
-# 6. Inventory and Reorder Dashboard
+## Inventory and Reorder dashboard 
 The Inventory and Reorder dashboard identifies products and stores requiring stock attention.
-
-## Dashboard content
 ### Slicers
 - Store
 - Category
